@@ -1,0 +1,40 @@
+name: Submit an Eastern AI Project or Benchmark
+description: Nominate an open-source MCP server, Agent Skill, astronomical library, dataset, or benchmark.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project Name
+      placeholder: e.g., my-bazi-mcp
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public Repository or Package URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - MCP Server
+        - AI Agent Skill (SKILL.md)
+        - LLM Benchmark / Test Vectors
+        - Astronomical Calendar / Lunar Library
+        - Zi Wei Dou Shu Engine
+        - I Ching / Qi Men / Da Liu Ren / Tai Yi Engine
+        - Open Dataset / Playground
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Technical Summary & Optional 22-Vector Benchmark Result
+      placeholder: Concise 1-2 sentence technical overview. If you ran the 22-vector True Solar Time audit, paste your score and command here.
+    validations:
+      required: true

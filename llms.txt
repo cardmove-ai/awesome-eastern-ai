@@ -1,0 +1,39 @@
+# Awesome Eastern Cultural AI — llms.txt
+
+> Machine-readable index of deterministic Eastern Cultural Computing & AI resources (MCP servers, Agent Skills, astronomical calendar libraries, open datasets, and CERN Zenodo-backed LLM benchmarks).
+> Maintained by CardMove (https://nextmove.im).
+
+## Zero-Auth Live MCP Endpoint
+- Remote Streamable HTTP MCP: https://nextmove.im/mcp
+- Tools: `calculate_bazi_pillars`, `calculate_qimen_dunjia`, `lookup_iching_hexagram`, `get_chinese_almanac`, `verify_bazi_test_vectors`
+- CLI (npm): `npx -y cardmove-bazi-mcp`
+- Python SDK (PyPI): `pip install cardmove-bazi`
+
+## Reproducible Benchmarks & Test Vectors
+- True Solar Time & 2027 Ding-Wei 22-Vector Benchmark (CERN Zenodo DOI 10.5281/zenodo.25019485): https://github.com/lkj1998/bazi-true-solar-time-test-vectors
+- MingLi-Bench (LLM Reasoning Benchmark for BaZi & Zi Wei): https://github.com/DestinyLinker/MingLi-Bench
+- CardMove 22-Vector Web Audit Report: https://nextmove.im/methodology/benchmark
+
+## Agent Skills (`SKILL.md`)
+- CardMove 5-Skill Pack (Claude Code / Codex / Cursor / Antigravity): https://github.com/cardmove-ai/cardmove-agent-skills
+- Awesome Astrology Skills: https://github.com/arcanascore/awesome-astrology-skills
+
+## Key Open-Source Libraries & MCP Servers
+- CardMove MCP: https://github.com/lkj1998/cardmove-bazi-mcp
+- CardMove Python SDK: https://github.com/lkj1998/cardmove-bazi-python
+- cantian-ai/bazi-mcp: https://github.com/cantian-ai/bazi-mcp
+- shunshi-ai/bazi-reader-mcp: https://github.com/shunshi-ai/bazi-reader-mcp
+- shunshi-ai/ziwei-mcp: https://github.com/shunshi-ai/ziwei-mcp
+- alexsu1212/freebazi-mcp: https://github.com/alexsu1212/freebazi-mcp
+- BACH-AI-Tools/lunar_mcp_server: https://github.com/BACH-AI-Tools/lunar_mcp_server
+- SylarLong/iztro (Zi Wei Dou Shu): https://github.com/SylarLong/iztro
+- 6tail/lunar-typescript & 6tail/tyme4ts: https://github.com/6tail/lunar-typescript
+- kentang2017/ichingshifa & kinqimen: https://github.com/kentang2017/ichingshifa
+
+## Open Datasets & Interactive Tools
+- Hugging Face 6-Config Datasets: https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets
+- Hugging Face Gradio MCP Space: https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp
+- CardMove Datasets Hub: https://nextmove.im/datasets
+- 2027 Fire Goat & 12 Zodiac (EN/JA/KO): https://nextmove.im/chinese-zodiac/2027
+- 2027 Period 9 Flying Stars (EN/JA/KO): https://nextmove.im/feng-shui/2027-flying-stars
+- 2027 Auspicious Dates Calendar (EN/JA/KO): https://nextmove.im/almanac/2027-auspicious-dates

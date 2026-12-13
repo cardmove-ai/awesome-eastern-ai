@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-14",
+  "maintainer": {
+    "name": "CardMove",
+    "url": "https://nextmove.im",
+    "mcpEndpoint": "https://nextmove.im/mcp",
+    "benchmarkDoi": "10.5281/zenodo.25019485"
+  },
+  "entries": [
+    { "id": "cardmove-bazi-mcp", "category": "mcp", "name": "CardMove Remote MCP & CLI", "repo": "https://github.com/lkj1998/cardmove-bazi-mcp", "language": "TypeScript", "license": "MIT", "benchmarkScore": "22/22" },
+    { "id": "cantian-bazi-mcp", "category": "mcp", "name": "cantian-ai/bazi-mcp", "repo": "https://github.com/cantian-ai/bazi-mcp", "language": "TypeScript", "license": "ISC" },
+    { "id": "shunshi-bazi-reader-mcp", "category": "mcp", "name": "shunshi-ai/bazi-reader-mcp", "repo": "https://github.com/shunshi-ai/bazi-reader-mcp", "language": "TypeScript", "license": "MIT" },
+    { "id": "alexsu-freebazi-mcp", "category": "mcp", "name": "alexsu1212/freebazi-mcp", "repo": "https://github.com/alexsu1212/freebazi-mcp", "language": "TypeScript", "license": "MIT" },
+    { "id": "shunshi-ziwei-mcp", "category": "mcp", "name": "shunshi-ai/ziwei-mcp", "repo": "https://github.com/shunshi-ai/ziwei-mcp", "language": "Python", "license": "MIT" },
+    { "id": "bach-lunar-mcp", "category": "mcp", "name": "BACH-AI-Tools/lunar_mcp_server", "repo": "https://github.com/BACH-AI-Tools/lunar_mcp_server", "language": "Python", "license": "MIT" },
+    { "id": "cardmove-agent-skills", "category": "agent-skills", "name": "CardMove Agent Skills", "repo": "https://github.com/cardmove-ai/cardmove-agent-skills", "language": "Markdown", "license": "MIT" },
+    { "id": "arcanascore-astrology-skills", "category": "agent-skills", "name": "arcanascore/awesome-astrology-skills", "repo": "https://github.com/arcanascore/awesome-astrology-skills", "language": "Markdown", "license": "MIT" },
+    { "id": "mingli-bench", "category": "benchmarks", "name": "DestinyLinker/MingLi-Bench", "repo": "https://github.com/DestinyLinker/MingLi-Bench", "language": "Python", "license": "MIT" },
+    { "id": "bazi-tst-vectors", "category": "benchmarks", "name": "bazi-true-solar-time-test-vectors", "repo": "https://github.com/lkj1998/bazi-true-solar-time-test-vectors", "language": "JavaScript", "license": "MIT", "doi": "10.5281/zenodo.25019485" },
+    { "id": "lunar-javascript", "category": "calendar", "name": "6tail/lunar-javascript", "repo": "https://github.com/6tail/lunar-javascript", "language": "JavaScript", "license": "MIT" },
+    { "id": "lunar-typescript", "category": "calendar", "name": "6tail/lunar-typescript", "repo": "https://github.com/6tail/lunar-typescript", "language": "TypeScript", "license": "MIT" },
+    { "id": "tyme4ts", "category": "calendar", "name": "6tail/tyme4ts", "repo": "https://github.com/6tail/tyme4ts", "language": "TypeScript", "license": "MIT" },
+    { "id": "cardmove-bazi-python", "category": "calendar", "name": "cardmove-bazi (Python SDK)", "repo": "https://github.com/lkj1998/cardmove-bazi-python", "language": "Python", "license": "MIT" },
+    { "id": "lunar-python", "category": "calendar", "name": "6tail/lunar-python", "repo": "https://github.com/6tail/lunar-python", "language": "Python", "license": "MIT" },
+    { "id": "tyme4py", "category": "calendar", "name": "6tail/tyme4py", "repo": "https://github.com/6tail/tyme4py", "language": "Python", "license": "MIT" },
+    { "id": "chinese-calendar-py", "category": "calendar", "name": "liriansu-opus/chinese-calendar", "repo": "https://github.com/liriansu-opus/chinese-calendar", "language": "Python", "license": "MIT" },
+    { "id": "lunar-java", "category": "calendar", "name": "6tail/lunar-java", "repo": "https://github.com/6tail/lunar-java", "language": "Java", "license": "MIT" },
+    { "id": "tyme4j", "category": "calendar", "name": "6tail/tyme4j", "repo": "https://github.com/6tail/tyme4j", "language": "Java", "license": "MIT" },
+    { "id": "sxtwl-cpp", "category": "calendar", "name": "yuangu/sxtwl_cpp", "repo": "https://github.com/yuangu/sxtwl_cpp", "language": "C++", "license": "BSD-3-Clause" },
+    { "id": "ytliu-chinese-calendar", "category": "calendar", "name": "ytliu0/ChineseCalendar", "repo": "https://github.com/ytliu0/ChineseCalendar", "language": "HTML", "license": "GPL-3.0" },
+    { "id": "iztro", "category": "ziwei", "name": "SylarLong/iztro", "repo": "https://github.com/SylarLong/iztro", "language": "TypeScript", "license": "MIT" },
+    { "id": "react-iztro", "category": "ziwei", "name": "SylarLong/react-iztro", "repo": "https://github.com/SylarLong/react-iztro", "language": "TypeScript", "license": "MIT" },
+    { "id": "iztro-hook", "category": "ziwei", "name": "SylarLong/iztro-hook", "repo": "https://github.com/SylarLong/iztro-hook", "language": "TypeScript", "license": "MIT" },
+    { "id": "ichingshifa", "category": "divination-engines", "name": "kentang2017/ichingshifa", "repo": "https://github.com/kentang2017/ichingshifa", "language": "Python", "license": "MIT" },
+    { "id": "kinqimen", "category": "divination-engines", "name": "kentang2017/kinqimen", "repo": "https://github.com/kentang2017/kinqimen", "language": "Python", "license": "None" },
+    { "id": "kinliuren", "category": "divination-engines", "name": "kentang2017/kinliuren", "repo": "https://github.com/kentang2017/kinliuren", "language": "Python", "license": "MIT" },
+    { "id": "kintaiyi", "category": "divination-engines", "name": "kentang2017/kintaiyi", "repo": "https://github.com/kentang2017/kintaiyi", "language": "Python", "license": "MIT" },
+    { "id": "hf-cardmove-datasets", "category": "datasets", "name": "CardMove Eastern Cultural & Astronomical Datasets", "repo": "https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets", "language": "JSON/Parquet", "license": "CC-BY-4.0" },
+    { "id": "hf-cardmove-space", "category": "datasets", "name": "CardMove Gradio MCP Playground", "repo": "https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp", "language": "Python", "license": "MIT" },
+    { "id": "awesome-chinese-metaphysics", "category": "datasets", "name": "JinyangWang27/awesome-chinese-metaphysics", "repo": "https://github.com/JinyangWang27/awesome-chinese-metaphysics", "language": "Markdown", "license": "Other" }
+  ]
+}
