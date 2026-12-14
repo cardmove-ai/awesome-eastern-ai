@@ -5,7 +5,7 @@
 
 ## Zero-Auth Live MCP Endpoint
 - Remote Streamable HTTP MCP: https://nextmove.im/mcp
-- Tools: `calculate_bazi_pillars`, `calculate_qimen_dunjia`, `lookup_iching_hexagram`, `get_chinese_almanac`, `verify_bazi_test_vectors`
+- Tools (8, Remote v1.3.0): `calculate_bazi_pillars`, `calculate_qimen_dunjia`, `lookup_iching_hexagram`, `get_chinese_almanac`, `verify_bazi_test_vectors`, `calculate_life_kua`, `calculate_zodiac_compatibility`, `get_2027_flying_stars`
 - CLI (npm): `npx -y cardmove-bazi-mcp`
 - Python SDK (PyPI): `pip install cardmove-bazi`
 
@@ -15,7 +15,7 @@
 - CardMove 22-Vector Web Audit Report: https://nextmove.im/methodology/benchmark
 
 ## Agent Skills (`SKILL.md`)
-- CardMove 5-Skill Pack (Claude Code / Codex / Cursor / Antigravity): https://github.com/cardmove-ai/cardmove-agent-skills
+- CardMove 6-Skill Pack (Claude Code / Codex / Cursor / Antigravity): https://github.com/cardmove-ai/cardmove-agent-skills
 - Awesome Astrology Skills: https://github.com/arcanascore/awesome-astrology-skills
 
 ## Key Open-Source Libraries & MCP Servers
@@ -35,5 +35,8 @@
 - Hugging Face Gradio MCP Space: https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp
 - CardMove Datasets Hub: https://nextmove.im/datasets
 - 2027 Fire Goat & 12 Zodiac (EN/JA/KO): https://nextmove.im/chinese-zodiac/2027
+- Astronomical Zodiac Calculator 1924–2030 (EN/JA/KO): https://nextmove.im/chinese-zodiac/calculator
+- Classical Zodiac Compatibility 144 Pairs (EN/JA/KO): https://nextmove.im/chinese-zodiac/compatibility
 - 2027 Period 9 Flying Stars (EN/JA/KO): https://nextmove.im/feng-shui/2027-flying-stars
+- Eight Mansions Life Kua Calculator + 2027 Overlay (EN/JA/KO): https://nextmove.im/feng-shui/kua-calculator
 - 2027 Auspicious Dates Calendar (EN/JA/KO): https://nextmove.im/almanac/2027-auspicious-dates

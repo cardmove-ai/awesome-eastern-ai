@@ -47,7 +47,7 @@ All BaZi engines and MCP servers are invited to run the open MIT **22-Vector Tru
 Connect deterministic Eastern calendrical and symbolic engines directly to Claude, ChatGPT, Cursor, Codex, Windsurf, or custom AI agents.
 
 ### Multi-Discipline & Zero-Auth Remote MCP
-- **[CardMove Remote MCP & CLI (`cardmove-bazi-mcp`)](https://github.com/lkj1998/cardmove-bazi-mcp)** `TypeScript` `MIT` — Zero-auth remote MCP (`https://nextmove.im/mcp`) + `npx -y cardmove-bazi-mcp` covering True Solar Time BaZi, Hourly Qi Men Dun Jia, 64 King Wen I Ching lookup, Chinese Almanac, and live 22-vector Zenodo benchmark verification. ([Live Playground](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp) · [Open API Docs](https://nextmove.im/docs/en/features/open-api))
+- **[CardMove Remote MCP & CLI (`cardmove-bazi-mcp`, Remote v1.3.0 — 8 Tools)](https://github.com/lkj1998/cardmove-bazi-mcp)** `TypeScript` `MIT` — Zero-auth remote MCP (`https://nextmove.im/mcp`) + `npx -y cardmove-bazi-mcp` covering True Solar Time BaZi, Hourly Qi Men Dun Jia, 64 King Wen I Ching lookup, Chinese Almanac, Eight Mansions Life Kua (+ 2027 Flying Stars overlay), 144-pair Chinese Zodiac Compatibility, 2027 Period 9 Flying Stars, and live 22-vector Zenodo benchmark verification. ([Live Playground](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp) · [Open API Docs](https://nextmove.im/docs/en/features/open-api))
 
 ### BaZi (四柱八字) MCP Servers
 - **[cantian-ai/bazi-mcp](https://github.com/cantian-ai/bazi-mcp)** `TypeScript` `ISC` — Early open-source MCP server returning structured BaZi chart data for LLM agents.
@@ -64,12 +64,13 @@ Connect deterministic Eastern calendrical and symbolic engines directly to Claud
 
 Drop-in `SKILL.md` skills for **Claude Code**, **OpenAI Codex**, **Cursor**, **Antigravity**, and **OpenClaw**.
 
-- **[CardMove Agent Skills (`cardmove-agent-skills`)](https://github.com/cardmove-ai/cardmove-agent-skills)** `Markdown / MCP` `MIT` — Five zero-API-key deterministic skills:
+- **[CardMove Agent Skills (`cardmove-agent-skills`)](https://github.com/cardmove-ai/cardmove-agent-skills)** `Markdown / MCP` `MIT` — Six zero-API-key deterministic skills:
   1. `bazi-true-solar-time` — Four Pillars with NOAA Equation of Time & historical IANA time zones
   2. `iching-fangcun` — 64 King Wen hexagram lookup by number, 6-line binary, trigrams, or keyword
   3. `qimen-hourly-chart` — Chai Bu Ju Hourly Qi Men Dun Jia Nine Palaces rotating plate
   4. `almanac-2027-solar-terms` — 2027 Ding-Wei (Fire Goat) 15-city exact-second Li Chun boundaries & Tong Shu auspicious dates
-  5. `fengshui-period9-2027` — 2027 Period 9 Full-Chart Fu Yin Flying Stars, Tai Sui (SW) & Three Killings (West)
+  5. `fengshui-period9-2027` — Classical Eight Mansions Life Kua (`calculate_life_kua`) + 2027 Period 9 Full-Chart Fu Yin Flying Stars (`get_2027_flying_stars`), Tai Sui (SW) & Three Killings (West)
+  6. `zodiac-compatibility-2027` — 12×12 classical Earthly Branch compatibility (`calculate_zodiac_compatibility`) + 1924–2030 Heavenly Stem Five-Element & Five Stem Combinations
 - **[arcanascore/awesome-astrology-skills](https://github.com/arcanascore/awesome-astrology-skills)** `Markdown` `MIT` — Curated directory of Agent Skills and MCP servers across Western & Eastern astrology, tarot, BaZi, Zi Wei, Qi Men, and I Ching.
 
 ---
