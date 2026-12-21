@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "maintainer": {
     "name": "CardMove",
     "url": "https://nextmove.im",
@@ -9,6 +9,7 @@
   },
   "entries": [
     { "id": "cardmove-bazi-mcp", "category": "mcp", "name": "CardMove Remote MCP & CLI", "repo": "https://github.com/lkj1998/cardmove-bazi-mcp", "language": "TypeScript", "license": "MIT", "benchmarkScore": "22/22" },
+    { "id": "kaucim-public-mcp", "category": "mcp", "name": "Kaucim MCP", "repo": "https://github.com/mingyan9989/kaucim-public-mcp", "language": "JavaScript", "license": "MIT" },
     { "id": "cantian-bazi-mcp", "category": "mcp", "name": "cantian-ai/bazi-mcp", "repo": "https://github.com/cantian-ai/bazi-mcp", "language": "TypeScript", "license": "ISC" },
     { "id": "shunshi-bazi-reader-mcp", "category": "mcp", "name": "shunshi-ai/bazi-reader-mcp", "repo": "https://github.com/shunshi-ai/bazi-reader-mcp", "language": "TypeScript", "license": "MIT" },
     { "id": "alexsu-freebazi-mcp", "category": "mcp", "name": "alexsu1212/freebazi-mcp", "repo": "https://github.com/alexsu1212/freebazi-mcp", "language": "TypeScript", "license": "MIT" },
