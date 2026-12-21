@@ -48,6 +48,7 @@ Connect deterministic Eastern calendrical and symbolic engines directly to Claud
 
 ### Multi-Discipline & Zero-Auth Remote MCP
 - **[CardMove Remote MCP & CLI (`cardmove-bazi-mcp`, Remote v1.3.0 — 8 Tools)](https://github.com/lkj1998/cardmove-bazi-mcp)** `TypeScript` `MIT` — Zero-auth remote MCP (`https://nextmove.im/mcp`) + `npx -y cardmove-bazi-mcp` covering True Solar Time BaZi, Hourly Qi Men Dun Jia, 64 King Wen I Ching lookup, Chinese Almanac, Eight Mansions Life Kua (+ 2027 Flying Stars overlay), 144-pair Chinese Zodiac Compatibility, 2027 Period 9 Flying Stars, and live 22-vector Zenodo benchmark verification. ([Live Playground](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp) · [Open API Docs](https://nextmove.im/docs/en/features/open-api))
+- **[Kaucim MCP](https://github.com/mingyan9989/kaucim-public-mcp)** `JavaScript` `MIT` · The local stdio adapter retrieves Wong Tai Sin fortune sticks by number and reads published references, articles and product details, while the keyless remote server also calculates BaZi and Zi Wei Dou Shu charts.
 
 ### BaZi (四柱八字) MCP Servers
 - **[cantian-ai/bazi-mcp](https://github.com/cantian-ai/bazi-mcp)** `TypeScript` `ISC` — Early open-source MCP server returning structured BaZi chart data for LLM agents.
